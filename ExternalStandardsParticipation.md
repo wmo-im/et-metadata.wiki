@@ -4,3 +4,4 @@ This page documents ET-Metadata participation in external standards development 
 | ET-Metadata member | SDO | Current participation |
 | --- | --- |---|
 | Tom Kralidis  | OGC |OGC API - Records, OGC API - EDR, OGC Pub/Sub, Reference Implementations, Code sprints|
+| Sylvain Grellet  | OGC |OGC Observations & Measurements (co-chair), OGC Sensorthings API, OGC WaterML2 line of standards, OGC WaterQuality IE (co-chair), OGC Hydro Domain Working Group, OGC Geoscience DWG|
