@@ -5,5 +5,5 @@ This page documents ET-Metadata participation in external standards development 
 | --- | --- |---|
 | Tom Kralidis  | OGC |OGC API - Records, OGC API - EDR, OGC Pub/Sub, Reference Implementations, Code sprints|
 | Sylvain Grellet  | OGC |OGC Observations & Measurements (co-chair), OGC Sensorthings API, OGC WaterML2 line of standards, OGC WaterQuality IE (co-chair), OGC Hydro Domain Working Group, OGC Geoscience DWG|
-| Sylvain Grellet | W3C  | Spatial Data on the Web:SOSA|
-| Steve Olson | OGC | OGC API - EDR, OGC Pub/Sub, TimeseriesML, GeoVolumes3D, reference Implementations |
+| Sylvain Grellet | W3C Spatial Data on the Web | SOSA|
+| Steve Olson | OGC | OGC API - EDR, MetOcean DWG, OGC Pub/Sub, TimeseriesML, GeoVolumes3D, reference Implementations |
