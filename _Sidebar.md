@@ -3,4 +3,4 @@
 * [Meetings](https://github.com/wmo-im/et-metadata/wiki/Meetings)
 * [External standards participation](https://github.com/wmo-im/et-metadata/wiki/ExternalStandardsParticipation)
 
-![World Meteorological Organization](https://community.wmo.int/themes/wmo/logo.png)
+![World Meteorological Organization](https://wmo.int/themes/custom/server_theme/dist/images/logo.svg)
